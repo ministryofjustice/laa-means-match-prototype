@@ -16,17 +16,13 @@
 <div class="govuk-form-group">
   <strong class="govuk-tag govuk-tag--purple govuk-!-margin-bottom-3">Recorded</strong>
   <h1 class="govuk-heading-xl">{{ data['name'] or "Keisha Brown" }}</h1>
-  <h2 class="govuk-heading-m govuk-!-margin-bottom-1">Client's legal aid number:<span class="govuk-body-l"> LA-100194</span></h2>
   <h2 class="govuk-heading-m govuk-!-margin-bottom-1">Reference number:<span class="govuk-body-l"> CW-103041</span></h2>
-  <h2 class="govuk-heading-m">Recorded on:<span class="govuk-body-l"> 15 Jan 2026</span></h2>
+  <h2 class="govuk-heading-m">Recorded on:<span class="govuk-body-l"> 15 December 2026</span></h2>
 
   <div class="govuk-button-group">
     <a href="#" role="button" draggable="false" class="govuk-button govuk-button--secondary" data-module="govuk-button" data-govuk-button-init="">
       Download as a PDF
     </a>
-    <!-- <button type="submit" class="govuk-button govuk-button--secondary" data-module="govuk-button" data-govuk-button-init="">
-      Generate legal help form
-    </button> -->
   </div>
 </div>
 
@@ -68,55 +64,88 @@
         </div>
         <div class="govuk-summary-card__content">
           <dl class="govuk-summary-list">
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Employment (PAYE) income
-              </dt>
-              <dd class="govuk-summary-list__value">
-                <p>Bank statement</p>
-              </dd>
-            </div>
+              <div class="govuk-summary-list__row">
+                <dt class="govuk-summary-list__key">
+                  Evidence of financial eligibility
+                </dt>
+                <dd class="govuk-summary-list__value">
+                  Yes
+                </dd>
+                <!-- <dd class="govuk-summary-list__actions">
+                  <a class="govuk-link" href="./do-they-have-evidence">Change<span class="govuk-visually-hidden"> whether they have evidence of financial eligibility</span></a>
+                </dd> -->
+              </div>
 
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Other income
-              </dt>
-              <dd class="govuk-summary-list__value">
-                <p>Student loan letter</p>
-              </dd>
-            </div>
+              <div class="govuk-summary-list__row">
+                <dt class="govuk-summary-list__key">
+                  Income
+                </dt>
+                <dd class="govuk-summary-list__value">
+                  <p><strong>Employed (PAYE) income</strong><br>
+                  Wage slips</p>
+                </dd>
+                <!-- <dd class="govuk-summary-list__actions">
+                  <a class="govuk-link" href="./evidence-income">Change<span class="govuk-visually-hidden"> evidence of employment income</span></a>
+                </dd> -->
+              </div>
+              
+              <div class="govuk-summary-list__row">
+                <dt class="govuk-summary-list__key">
+                  Evidence of expenditure
+                </dt>
+                <dd class="govuk-summary-list__value">
+                  Yes
+                </dd>
+                <!-- <dd class="govuk-summary-list__actions">
+                  <a class="govuk-link" href="./do-they-have-evidence-expenditure">Change<span class="govuk-visually-hidden"> whether they have evidence of expenditure</span></a>
+                </dd> -->
+              </div>
+
+              <div class="govuk-summary-list__row">
+                <dt class="govuk-summary-list__key">
+                  Expenditure
+                </dt>
+                <dd class="govuk-summary-list__value">
+                  <p><strong>Income Tax and National Insurance</strong><br>
+                  Wage slips</p>
+                  <p><strong>Housing Costs</strong><br>
+                  Bank statement</p>
+                  <p><strong>Child Care Costs</strong><br>
+                  Bank statement</p>
+                </dd>
+                <!-- <dd class="govuk-summary-list__actions">
+                  <a class="govuk-link" href="./evidence-capital">Change<span class="govuk-visually-hidden"> evidence of capital</span></a>
+                </dd> -->
+              </div>
+
+              <div class="govuk-summary-list__row">
+                <dt class="govuk-summary-list__key">
+                  Evidence of capital
+                </dt>
+                <dd class="govuk-summary-list__value">
+                  No, evidence not required
+                </dd>
+                <!-- <dd class="govuk-summary-list__actions">
+                  <a class="govuk-link" href="./do-they-have-evidence-capital">Change<span class="govuk-visually-hidden"> whether they have evidence of capital</span></a>
+                </dd> -->
+              </div>
+
+              <!-- <div class="govuk-summary-list__row">
+                <dt class="govuk-summary-list__key">
+                  Capital
+                </dt>
+                <dd class="govuk-summary-list__value">
+                  Bank statement
+                </dd>
+                <dd class="govuk-summary-list__actions">
+                  <a class="govuk-link" href="./evidence-capital">Change<span class="govuk-visually-hidden"> evidence of capital</span></a>
+                </dd>
+              </div> -->
           </dl>
         </div>
       </div>
 
-      <div class="govuk-summary-card">
-        <div class="govuk-summary-card__title-wrapper">
-          <h2 class="govuk-summary-card__title">
-            Evidence of expenditure and capital
-          </h2>
-        </div>
-        <div class="govuk-summary-card__content">
-          <dl class="govuk-summary-list">
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Housing costs
-              </dt>
-              <dd class="govuk-summary-list__value">
-                <p>No evidence required</p>
-              </dd>
-            </div>
-            
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Capital
-              </dt>
-              <dd class="govuk-summary-list__value">
-                <p>No evidence required</p>
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </div>
+
 
       <div class="govuk-summary-card">
         <div class="govuk-summary-card__title-wrapper">
@@ -125,7 +154,7 @@
           </h2>
         </div>
         <div class="govuk-summary-card__content">
-          <p>Declaration signed by client on 15 Jan 2026</p>
+          <p>Declaration signed by client on 14 December 2026</p>
         </div>
       </div>
 

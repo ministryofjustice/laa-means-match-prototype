@@ -15,17 +15,13 @@
   <div class="govuk-form-group">
     <strong class="govuk-tag govuk-tag--purple govuk-!-margin-bottom-3">Recorded</strong>
     <h1 class="govuk-heading-xl">{{ data['name'] or "Keisha Brown" }}</h1>
-    <h2 class="govuk-heading-m govuk-!-margin-bottom-1">Client's legal aid number:<span class="govuk-body-l"> LA-100194</span></h2>
     <h2 class="govuk-heading-m govuk-!-margin-bottom-1">Reference number:<span class="govuk-body-l"> CW-103041</span></h2>
-    <h2 class="govuk-heading-m">Recorded on:<span class="govuk-body-l"> 15 Jan 2026</span></h2>
+    <h2 class="govuk-heading-m">Recorded on:<span class="govuk-body-l"> 15 December 2026</span></h2>
 
     <div class="govuk-button-group">
       <a href="#" role="button" draggable="false" class="govuk-button govuk-button--secondary" data-module="govuk-button" data-govuk-button-init="">
         Download as a PDF
       </a>
-      <!-- <button type="submit" class="govuk-button govuk-button--secondary" data-module="govuk-button" data-govuk-button-init="">
-        Generate legal help form
-      </button> -->
     </div>
   </div>
 
@@ -69,27 +65,29 @@
           <dl class="govuk-summary-list">
             
             <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Full name
-              </dt>
-              <dd class="govuk-summary-list__value">
-                {{ data['name'] or "Keisha Brown" }}
-              </dd>
-              <!-- <dd class="govuk-summary-list__actions">
-                <a class="govuk-link" href="./client-details">Change<span class="govuk-visually-hidden"> name</span></a>
-              </dd> -->
-            </div>
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Name change
-              </dt>
-              <dd class="govuk-summary-list__value">
-                {{ data['name-change'] or "No" }}
-              </dd>
-              <!-- <dd class="govuk-summary-list__actions">
-                <a class="govuk-link" href="./client-details">Change<span class="govuk-visually-hidden"> whether name has changed</span></a>
-              </dd> -->
-            </div>
+            <dt class="govuk-summary-list__key">
+              First name
+            </dt>
+            <dd class="govuk-summary-list__value">
+              {{ data['first-name'] or "Keisha" }}
+            </dd>
+            <!-- <dd class="govuk-summary-list__actions">
+              <a class="govuk-link" href="./client-details">Change<span class="govuk-visually-hidden"> first name</span></a>
+            </dd> -->
+          </div>
+
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Last name
+            </dt>
+            <dd class="govuk-summary-list__value">
+              {{ data['last-name'] or "Brown" }}
+            </dd>
+            <!-- <dd class="govuk-summary-list__actions">
+              <a class="govuk-link" href="./client-details">Change<span class="govuk-visually-hidden"> last name</span></a>
+            </dd> -->
+          </div>
+
             <div class="govuk-summary-list__row">
               <dt class="govuk-summary-list__key">
                 Date of birth
@@ -99,17 +97,6 @@
               </dd>
               <!-- <dd class="govuk-summary-list__actions">
                 <a class="govuk-link" href="./client-details">Change<span class="govuk-visually-hidden"> date of birth</span></a>
-              </dd> -->
-            </div>
-            <div class="govuk-summary-list__row">
-              <dt class="govuk-summary-list__key">
-                Place of birth
-              </dt>
-              <dd class="govuk-summary-list__value">
-                {{ data['place-of-birth'] or "London" }}
-              </dd>
-              <!-- <dd class="govuk-summary-list__actions">
-                <a class="govuk-link" href="./client-details">Change<span class="govuk-visually-hidden"> place of birth</span></a>
               </dd> -->
             </div>
             
@@ -123,6 +110,18 @@
               </dd>
               <!-- <dd class="govuk-summary-list__actions">
                 <a class="govuk-link" href="./nino">Change<span class="govuk-visually-hidden"> National Insurance number</span></a>
+              </dd> -->
+            </div>
+
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Has address
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ data['has-address'] or "Yes" }}
+              </dd>
+              <!-- <dd class="govuk-summary-list__actions">
+                <a class="govuk-link" href="./nino">Change<span class="govuk-visually-hidden"> whether client has address</span></a>
               </dd> -->
             </div>
 
@@ -176,13 +175,61 @@
             </div>
             <div class="govuk-summary-list__row">
               <dt class="govuk-summary-list__key">
-                Means assessment needed
+                Type of family law
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ data['family-law-type'] or "Private" }}
+              </dd>
+              <!-- <dd class="govuk-summary-list__actions">
+                <a class="govuk-link" href="./family-type-of-case">Change<span class="govuk-visually-hidden"> type of family law</span></a>
+              </dd> -->
+            </div>
+
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Transitional EU arrangements or an international maintenance agreement
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ data['family-private-non-means'] or "No" }}
+              </dd>
+              <!-- <dd class="govuk-summary-list__actions">
+                <a class="govuk-link" href="./family-private-non-means-question">Change<span class="govuk-visually-hidden"> type of family law</span></a>
+              </dd> -->
+            </div>
+
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Legal aid to get a protective injunction order
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ data['family-private-domestic-abuse'] or "No" }}
+              </dd>
+              <!-- <dd class="govuk-summary-list__actions">
+                <a class="govuk-link" href="./family-private-domestic-abuse">Change<span class="govuk-visually-hidden"> type of family law</span></a>
+              </dd> -->
+            </div>
+
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Evidence case is in scope
+              </dt>
+              <dd class="govuk-summary-list__value">
+                {{ data['scoping-evidence'] or "Evidence of domestic abuse (Schedule 1)" }}
+              </dd>
+              <!-- <dd class="govuk-summary-list__actions">
+                <a class="govuk-link" href="./family-private-evidence">Change<span class="govuk-visually-hidden"> evidence case is in scope</span></a>
+              </dd> -->
+            </div>
+
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Confirm merits
               </dt>
               <dd class="govuk-summary-list__value">
                 Yes
               </dd>
               <!-- <dd class="govuk-summary-list__actions">
-                <a class="govuk-link" href="./means-required">Change<span class="govuk-visually-hidden"> address</span></a>
+                <a class="govuk-link" href="./confirm-merits-criteria">Change<span class="govuk-visually-hidden"> merits criteria confirmation</span></a>
               </dd> -->
             </div>
           </dl>
