@@ -21,6 +21,8 @@ require('./routes/v14/routing.js')(router)
 require('./routes/v15/routing.js')(router)
 require('./routes/MVP/routing.js')(router)
 require('./routes/v16/routing.js')(router)
+require('./routes/v17/routing.js')(router)
+
 
 
 
