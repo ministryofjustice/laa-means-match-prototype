@@ -140,7 +140,7 @@ router.post(version + 'does-client-have-address-answer', function (req, res) {
       res.redirect(version + 'check-answers-client-details')
     } 
     else {
-      res.redirect(version + 'client-find-address-manual')
+      res.redirect(version + 'client-find-address')
     }
 })
 
