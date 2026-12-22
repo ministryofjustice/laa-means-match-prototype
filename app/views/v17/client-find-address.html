@@ -17,7 +17,7 @@
     <div class="govuk-grid-column-two-thirds">
 
       <span class="govuk-caption-l">Client and case details</span>
-      <h1 class="govuk-heading-l">Find your client's current address</h1>
+      <h1 class="govuk-heading-l">Find your client's home address</h1>
 
       <form method="post" action="./client-choose-address">
 
@@ -29,8 +29,6 @@
           <input class="govuk-input govuk-input--width-10" id="postcode" name="postcode" type="text" aria-describedby="postcode-hint">
         </div>
 
-       <p><a href="./client-find-address-manual" class="govuk-link">Enter the address manually</a></p>
-
         <!-- Property name or number -->
         <div class="govuk-form-group">
           <label class="govuk-label govuk-label--m" for="address-line-1">
@@ -41,6 +39,14 @@
           </div>
           <input class="govuk-input govuk-input--width-10" id="address-line-1" name="address-line-1" type="text" aria-describedby="address-line-1-hint">
         </div>
+
+        <p class="govuk-body govuk-!-margin-bottom-3">
+          <a href="./client-find-address-manual" class="govuk-link">Enter the address manually</a>
+        </p>
+
+        <p class="govuk-body govuk-!-margin-bottom-6">
+          <a class="govuk-link" href="client-find-address-manual-overseas">The address is not in the UK</a>
+        </p>
 
         <button type="submit" class="govuk-button" data-module="govuk-button">
           Continue
